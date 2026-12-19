@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0-alpha.25",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-voice/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-voice/releases/download/v0.1.0-alpha.3/plugin-voice.zip",
-  "sha256": "e89910309c58a8d0ce080fdc4910b633d0b62bd24ee7bdd37c91602b41456123"
+  "sha256": "9a65b06e4ae12b639e36e555d0b475ecb9fc9834d0e41a42ed174a91a660964c"
 }
